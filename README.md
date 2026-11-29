@@ -54,11 +54,17 @@ The models were evaluated using:
 
 ### Results Summary
 
-| Model | Performance |
-|--------|-------------|
-| Decision Tree | Highest accuracy on the evaluation dataset |
-| Random Forest | Excellent performance with strong generalization |
-| K-NN | Lower performance compared to the other models |
+Evaluated on a held-out test set of 184 patients (20% stratified split, `random_state=42`) across 5 severity classes (0 = no disease, 4 = most severe).
+
+| Model | Accuracy | Weighted F1 | Macro F1 |
+|---|---|---|---|
+| Decision Tree | 0.55 | 0.55 | 0.40 |
+| k-NN | 0.55 | 0.51 | 0.31 |
+| Random Forest | 0.62 | 0.60 | 0.37 |
+
+- Random Forest performed best overall. A majority-class baseline (always predicting "no disease") scores about 0.45 accuracy.
+- All models struggle with the rare severe classes (3 and 4, with only 21 and 6 test samples).
+- Limitations: a single train/test split and default hyperparameters. Next steps: cross-validation, hyperparameter tuning, and a binary (disease vs. no disease) formulation.
 
 ---
 
@@ -70,13 +76,13 @@ The models were evaluated using:
 - NumPy
 - Scikit-learn
 - Matplotlib
+- Seaborn
 
 ---
 
 ## 📂 Repository Contents
 
 - 📓 Machine Learning Notebook (.ipynb)
-- 📄 Project Report (.pdf)
 
 ---
 
@@ -87,7 +93,6 @@ The models were evaluated using:
 - Training and testing Machine Learning models.
 - Comparing algorithm performance.
 - Evaluating model accuracy using classification metrics.
-- Preparing the project documentation and report.
 
 ---
 
@@ -106,8 +111,5 @@ The models were evaluated using:
 **WED ALSAIARI**
 
 GitHub: https://github.com/wedalsayari
-## 🔗 Project Links
 
-- [View Google Colab Notebook](https://colab.research.google.com/drive/1GftfIHHV0qmzB9s94QMDkncRVJLMGsmV?usp=sharing)
-
-- [View Kaggle Notebook](https://www.kaggle.com/code/allwd2/predicting-heart-disease-using-machine-learning-al/edit) 
+LinkedIn: https://www.linkedin.com/in/wed-alsaiari-b41933452
