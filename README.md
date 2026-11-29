@@ -83,6 +83,9 @@ Evaluated on a held-out test set of 184 patients (20% stratified split, `random_
 ## 📂 Repository Contents
 
 - 📓 Machine Learning Notebook (.ipynb)
+- 📄 Project Report (.pdf)
+
+> Note: the PDF report was written before a data-leakage fix; the corrected results are in the Results Summary above.
 
 ---
 
@@ -93,6 +96,7 @@ Evaluated on a held-out test set of 184 patients (20% stratified split, `random_
 - Training and testing Machine Learning models.
 - Comparing algorithm performance.
 - Evaluating model accuracy using classification metrics.
+- Preparing the project documentation and report.
 
 ---
 
@@ -113,3 +117,7 @@ Evaluated on a held-out test set of 184 patients (20% stratified split, `random_
 GitHub: https://github.com/wedalsayari
 
 LinkedIn: https://www.linkedin.com/in/wed-alsaiari-b41933452
+
+## 🔗 Project Links
+
+- [View Google Colab Notebook](https://colab.research.google.com/drive/1xD-i6ljShEYGCzO1RgABqAOoecAgMtUi?usp=sharing)
